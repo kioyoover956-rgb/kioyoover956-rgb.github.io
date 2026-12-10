@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全部羊毛 · 毛线精选</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f2f2f7;color:#1d1d1f;line-height:1.6;padding:0 0 60px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.72);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid rgba(0,0,0,.06);padding:14px 20px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.head-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.back{color:#0071e3;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+h1{font-size:22px;letter-spacing:.5px}
+.sub{color:#6e6e73;font-size:14px;margin-top:4px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.chip{border:1px solid rgba(0,0,0,.12);background:rgba(255,255,255,.8);backdrop-filter:blur(12px);border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;color:#1d1d1f}
+.chip.active{background:#1d1d1f;color:#fff;border-color:#1d1d1f}
+.search{width:100%;padding:11px 14px;border-radius:12px;border:1px solid rgba(0,0,0,.12);font-size:15px;margin:10px 0 4px;background:rgba(255,255,255,.85)}
+.count{color:#6e6e73;font-size:13px;margin:8px 2px 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:rgba(255,255,255,.72);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.7);border-radius:20px;padding:18px;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.badge{background:#e8f1ff;color:#0b5fff;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px}
+.score{font-size:12px;color:#6e6e73}
+.card h3{font-size:17px;line-height:1.4;margin-bottom:6px}
+.value{font-weight:700;color:#0b5fff;font-size:15px;margin-bottom:6px}
+.summary{font-size:14px;color:#333;margin-bottom:8px}
+.meta{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:#6e6e73;margin-bottom:8px}
+.card details{font-size:13px;color:#333;margin:6px 0}
+.card summary{cursor:pointer;font-weight:600;color:#1d1d1f}
+.card ol{margin:6px 0 6px 18px}
+.risk{font-size:12px;color:#8e8e93;margin:8px 0}
+.go{display:inline-block;margin-top:6px;color:#0071e3;font-weight:700;text-decoration:none;font-size:14px}
+.empty{text-align:center;color:#6e6e73;padding:40px 0;display:none}
+footer{text-align:center;color:#8e8e93;font-size:12px;margin-top:36px}
+</style>
+</head>
+<body>
+<header><div class="wrap head-row"><a class="back" href="http://maoxianai.cv/">← 回导航页</a><div><h1>全部羊毛</h1><p class="sub">毛线精选 · 全球羊毛情报 · 仅作情报记录，非投资建议</p></div></div></header>
+<main class="wrap">
+  <div class="filters"><button class="chip" data-filter="all">全部</button><button class="chip" data-filter="vps">云服务</button><button class="chip" data-filter="bank">银行开户</button><button class="chip" data-filter="ai">AI 订阅</button><button class="chip" data-filter="ucard">虚拟卡</button><button class="chip" data-filter="crypto">加密货币</button><button class="chip" data-filter="software">软件工具</button></div>
+  <input class="search" id="q" type="search" placeholder="搜索羊毛：比如 Chase、AWS、Bitget…">
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid">
+<article class="card" data-cat="crypto" data-title="bitget 新用户：注册交易最高解锁 $12,000 奖励">
+  <div class="card-top"><span class="badge">加密货币</span><span class="score">价值 100 分</span></div>
+  <h3>Bitget 新用户：注册交易最高解锁 $12,000 奖励</h3>
+  <p class="value">Sign up, Trade &amp; Unlock Up to $12,000</p>
+  <p class="summary">Bitget 官网活动页确认：2026-11-20 至 2026-12-20，新用户完成充值与交易任务最高可解锁 $12,000 奖励，基础任务可得 40 USDT 交易赠金。</p>
+  <div class="meta"><span>截止：2026-12-20</span><span>地区：全球（不含美国、加拿大、中国大陆、印度、越南、法国、德国、新加坡、中国香港等受限地区）</span></div>
+  <details><summary>参与条件</summary><p>仅限活动期间注册的新用户；基础任务：首次净充值 ≥200 USDT 并持有 24 小时 + 首笔交易量 ≥4,000 USDT 得 40 USDT 交易赠金（每日限 100 名）；期货量 ≥50,000 USDT 得 50 USDT、≥500,000 USDT 得 100 USDT 持仓加成券；VIP 里程碑最高 $3,500 XRP；每日奖池上限 $60,000，先到先得；越南、孟加拉、印度、中国大陆、印尼、巴基斯坦、土耳其等地区不参与</p></details>
+  <details><summary>领取步骤</summary><ol><li>在活动期间注册 Bitget 账户并完成 KYC</li><li>完成首次净充值 ≥200 USDT 并持有 24 小时</li><li>完成首笔交易、交易量达 4,000 USDT</li><li>按量级解锁期货任务奖励</li><li>活动结束后 7 个工作日内发放，7 天内在奖励中心领取</li></ol></details>
+  <p class="risk">仅作情报记录，非投资建议；期货交易高风险、可能亏损本金，奖励多为交易赠金/加成券而非现金，注意当地法规与 Bitget 平台规则。</p>
+  <a class="go" href="https://www.bitget.com/asia/events/activities/new/7135c3116c705921b43d457a1bfb9b18" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="hsbc 美国 premier 支票账户 share the experience 推荐开户最高 $2,500">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 100 分</span></div>
+  <h3>HSBC 美国 Premier 支票账户 Share the Experience 推荐开户最高 $2,500</h3>
+  <p class="value">Open an HSBC Premier checking account and earn up to $2,500</p>
+  <p class="summary">HSBC 美国官网已打开核实，推荐开户最高 $2,500，2026-07-01 至 2027-06-30。</p>
+  <div class="meta"><span>截止：2027-06-30</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>需经现有 HSBC Premier 客户推荐并在开户时提供其个性化推荐码（事后不可补）；新客户须为美国 HSBC 新客户，年满18岁、有 SSN、美国手机号和美国住址；开户后30天内达到合格余额并维持3个完整日历月：$100,000-$249,999.99 得 $1,500，$250,000+ 得 $2,500；推荐人每成功推荐得 $750，每年上限 $7,500；奖金在完全达标后8-10周内存入</p></details>
+  <details><summary>领取步骤</summary><ol><li>从 HSBC Premier 客户处获取个性化推荐码</li><li>在 2027-06-30 前通过 us.hsbc.com/refer、财富中心或国际银行中心开立 HSBC Premier 支票账户并填写推荐码</li><li>开户后30天内存入/投资达到合格余额</li><li>维持合格余额3个完整日历月</li><li>等待8-10周奖金到账</li></ol></details>
+  <p class="risk">仅作情报记录，非投资/理财建议；高门槛存款（$10万起），注意美国当地法规、税务与 HSBC 条款，欧盟/欧洲经济区/英国居民不适用此美国产品。</p>
+  <a class="go" href="https://www.us.hsbc.com/share-the-experience/referral/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ucard" data-title="wise 邀请计划：新用户得 1 次免费转账">
+  <div class="card-top"><span class="badge">虚拟卡</span><span class="score">价值 100 分</span></div>
+  <h3>Wise 邀请计划：新用户得 1 次免费转账</h3>
+  <p class="value">Every referral recipient will get a discount to try out Wise — a free transfer, or a choice between a free transfer and a free card, depending on your region（免费转账上限因地区而异，约 500–700 美元等值）</p>
+  <p class="summary">Wise 官方帮助中心确认邀请计划长期有效：新用户经邀请链接注册可得 1 次免费转账（上限因地区而异），邀请人完成 3 位合格邀请后另有奖励。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（Wise 支持的 70+ 国家/地区，金额与规则因地区而异）</span></div>
+  <details><summary>参与条件</summary><p>仅限通过邀请链接注册的 Wise 新用户；免费转账仅适用于跨币种转账（同币种转账不计入）；邀请人奖励按地区而定，需被邀请人完成合格转账后领取，奖励须在获得资格后 1 年内领取；具体金额与门槛以账户邀请页显示为准，各地区不同</p></details>
+  <details><summary>领取步骤</summary><ol><li>通过邀请人的 Wise 邀请链接注册新账户</li><li>完成身份验证</li><li>发起一笔跨币种国际转账</li><li>手续费减免在结算时自动适用</li><li>邀请人可在被邀请人完成合格转账后领取奖励</li></ol></details>
+  <p class="risk">仅作情报记录；免费额度与邀请人奖励金额因地区而异，以官网邀请页显示为准，请注意当地法规与 Wise 平台规则。</p>
+  <a class="go" href="https://Wise.com/help/articles/7vTYerlMrgU24Wzn1fUoXP/how-does-the-partnership-invite-program-work?origin=related-article-2566728" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="crypto" data-title="coinbase 新用户奖励：首购 50 美元得 10–2,000 美元 btc（随机）">
+  <div class="card-top"><span class="badge">加密货币</span><span class="score">价值 100 分</span></div>
+  <h3>Coinbase 新用户奖励：首购 50 美元得 10–2,000 美元 BTC（随机）</h3>
+  <p class="value">randomly receive a reward in Bitcoin between $10 - $2,000（99% 为 $10–$100，1% 为 $1,000 或 $2,000）</p>
+  <p class="summary">Coinbase 官方帮助中心：美国新用户首笔单笔购币满 50 美元，可随机获得 10–2,000 美元 BTC，99% 落在 10–100 美元区间。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限美国新用户；开户后 1 年内完成首笔单笔 50 美元及以上的加密货币购买（多笔累计不满 50 美元无效，低于 50 美元的单笔首购将丧失资格）；奖励金额由 Coinbase 随机决定；数量有限、可随时撤销；不能与其他优惠或推荐计划叠加；需通过风控审核</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 Coinbase 创建新账户</li><li>添加支付方式</li><li>在开户后 1 年内完成首笔单笔 50 美元以上的加密货币购买</li><li>领取奖励，BTC 将在短期内到账</li></ol></details>
+  <p class="risk">仅作情报记录，非投资建议；奖励金额随机且到账后价值随市场波动；请注意当地法规与 Coinbase 平台规则。</p>
+  <a class="go" href="https://help.coinbase.com/en/coinbase/getting-started/getting-started-with-coinbase/new-customer-incentive" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="chase total checking + chase savings 开户奖励最高 $900">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 100 分</span></div>
+  <h3>Chase Total Checking + Chase Savings 开户奖励最高 $900</h3>
+  <p class="value">Get $900 for both (an extra $400 bonus)；单独开户为$300 / $200</p>
+  <p class="summary">新客户开Chase Total Checking并在90天内收到一笔合格direct deposit得$300；开Chase Savings并在30天内存入$15,000新资金、维持90天得$200；两户同时开并全部达标再加$400，合计$900。</p>
+  <div class="meta"><span>截止：2027-01-27</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限新客户（无现有Chase支票/储蓄账户；90天内关过户或3年内负余额关户者除外）；每两年只能领一次同类开户奖励；Total Checking月费$15、Savings月费$5（满足条件可免）；奖金计为利息、报1099-INT；Zelle、外部转账、退税等不算合格direct deposit。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在线或到分行用优惠码开设Chase Total Checking与Chase Savings（须同时开户才能拿额外$400）</li><li>90天内让工资/养老金/政府福利direct deposit入账支票账户</li><li>30天内存入$15,000以上新资金到储蓄账户并维持90天</li><li>达标后15天内奖金到账</li></ol></details>
+  <p class="risk">仅作情报记录，不构成金融建议；需注意当地法规与平台规则，奖金可能需纳税，开户前请阅读Chase官方条款。</p>
+  <a class="go" href="https://www.chase.com/personal/offers/checking-and-savings" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="hsbc美国premier支票开户奖励：最高$3,000">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 100 分</span></div>
+  <h3>HSBC美国Premier支票开户奖励：最高$3,000</h3>
+  <p class="value">$1,000-$3,000现金奖励（$50,000起新资金）</p>
+  <p class="summary">HSBC美国官方Q4 2026条款：2026-09-01至2026-12-31期间开立HSBC Premier支票账户，30天内存入$50,000以上新资金并维持3个完整日历月，按档位得$1,000（$50,000起）、$1,500（$100,000起）、$2,000（$250,000起）或$3,000（$500,000起）。</p>
+  <div class="meta"><span>截止：2026-12-31</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限从未持有美国HSBC账户的新客户；须在30天内存入新资金并维持3个完整日历月；须保持营销邮件订阅；Premier账户月费$50（余额$100,000以上可豁免），低于豁免门槛仍可领奖但需注意费用。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在2026-12-31前开立HSBC Premier支票账户</li><li>30天内转入$50,000以上新资金或合格投资资产</li><li>维持该余额3个完整日历月</li><li>保持营销邮件订阅，等待奖励发放</li></ol></details>
+  <p class="risk">仅作情报记录；大额存款与账户月费风险较高，注意当地法规、税务与银行条款。</p>
+  <a class="go" href="https://www.us.hsbc.com/content/dam/hsbc/us/docs/pdf/new-customer-cash-offer.pdf" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="chase 开户奖励：支票+储蓄合计最高 $900">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 100 分</span></div>
+  <h3>Chase 开户奖励：支票+储蓄合计最高 $900</h3>
+  <p class="value">$900（支票$300+储蓄$200+额外$400）</p>
+  <p class="summary">Chase 开户奖励：新客户开 Total Checking 得 $300，Savings 得 $200，同时开两户并达标合计 $900，优惠截至 2027-01-27。</p>
+  <div class="meta"><span>截止：2027-01-27</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限新客户（无 Chase 支票/储蓄账户）；Total Checking 需在优惠登记后 90 天内收到一笔合格直接存款；Savings 需 30 天内存入 $15,000 新资金并维持 90 天；同时开两户并达标可多得 $400，合计 $900；每两年限领一次同类奖励。</p></details>
+  <details><summary>领取步骤</summary><ol><li>用优惠码在线或到分行开户</li><li>Total Checking 在 90 天内设置直接存款</li><li>Savings 在 30 天内存入 $15,000 新资金并维持 90 天</li><li>达标后 15 天内收到奖金</li></ol></details>
+  <p class="risk">仅作情报记录：奖金计入利息收入，需报税（1099-INT）；需在美国有合法身份与地址开户，注意当地法规与银行条款。</p>
+  <a class="go" href="https://www.chase.com/personal/offers/checking-and-savings?channel=MON&amp;hybridBundle=hybrid&amp;jp_aid_a=T_81425&amp;jp_aid_p=211143753&amp;wa_pid=mobile_chase_ios_products%2Fmobiletile1.defaultAID&amp;wa_v1st=57755636746A4236" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="aws free tier：新客户最高$200免费额度（免费计划6个月）">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>AWS Free Tier：新客户最高$200免费额度（免费计划6个月）</h3>
+  <p class="value">Starting July 15, 2025, new AWS customers will receive up to $200 in AWS Free Tier credits, which can be applied towards eligible AWS services.</p>
+  <p class="summary">自2025年7月15日起，AWS新客户注册可获得最高$200的AWS Free Tier额度，可用于符合条件的AWS服务；免费计划自账户创建起6个月，额度须在账户创建后12个月内用完。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（AWS GovCloud地区除外）</span></div>
+  <details><summary>参与条件</summary><p>仅限AWS新客户；注册时须选择免费计划或付费计划；免费计划自账户创建起6个月；额度须在12个月内用完；超出免费额度按标准按量付费。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在aws.amazon.com注册AWS账户并完成身份验证</li><li>注册时选择免费计划</li><li>在6个月免费计划期内使用$200额度与Always Free服务</li><li>额度用完或到期前决定是否升级为付费计划</li></ol></details>
+  <p class="risk">仅作情报记录；须绑定付款方式，超出免费额度会按标准费率扣费，请以AWS官网为准并设置账单提醒。</p>
+  <a class="go" href="https://aws.amazon.com/free/registration-faqs/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="sofi 最高$400直接存款奖励（另享最高4.40% apy）">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 90 分</span></div>
+  <h3>SoFi 最高$400直接存款奖励（另享最高4.40% APY）</h3>
+  <p class="value">Earn up to a $400 checking account bonus. Open a new SoFi Checking and Savings account and earn a $50 or $400 bank account bonus with eligible direct deposit of $1,000 or more.</p>
+  <p class="summary">开立首个SoFi Checking and Savings账户并设置合格直接存款：25天内累计直接存款$1,000–$4,999.99得$50，$5,000以上得$400；另有储蓄APY提升最高4.40% APY，最长6个月。</p>
+  <div class="meta"><span>截止：2027-12-31</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限从未在SoFi设置过直接存款的新老会员；首次合格直接存款须在2027年12月31日前到账；奖励按首次存款后25天内累计直接存款总额分档；每人限一次；奖励在达标后7个工作日内发放。</p></details>
+  <details><summary>领取步骤</summary><ol><li>通过SoFi官网或App开立首个Checking and Savings账户</li><li>在60天内设置合格直接存款</li><li>25天内累计直接存款满$5,000可拿满$400</li><li>达标后7个工作日内奖励入账</li></ol></details>
+  <p class="risk">仅作情报记录，非投资或开户建议；需美国资格与合格直接存款，请核对当地法规与SoFi官方条款，APY为浮动利率。</p>
+  <a class="go" href="https://www.sofi.com/banking/checking-offer/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ucard" data-title="crypto.com visa signature 信用卡开卡奖励最高$300 cro">
+  <div class="card-top"><span class="badge">虚拟卡</span><span class="score">价值 90 分</span></div>
+  <h3>Crypto.com Visa Signature 信用卡开卡奖励最高$300 CRO</h3>
+  <p class="value">Earn up to $300 in CRO when you open a Crypto.com Visa Signature Credit Card and meet the qualifying spend amounts within your first 90 days</p>
+  <p class="summary">新持卡人在开户后90天内达标消费可得CRO奖励：消费$1,500得$100 CRO，$2,000得$200 CRO，$5,000得$300 CRO；该卡日常消费返1.5%–6% CRO，无年费。</p>
+  <div class="meta"><span>截止：2027-03-31</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅Crypto.com Visa Signature信用卡新持卡人，且加入Level Up计划；90天内按等级达标消费（$1,500/$2,000/$5,000）；须通过信用审批；发卡行为Comenity Capital Bank。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在Crypto.com App注册/登录并完成身份验证</li><li>申请Crypto.com Visa Signature信用卡并通过审批</li><li>加入Level Up计划</li><li>开户后90天内完成对应等级的消费金额</li><li>等待奖励发放至Crypto.com账户</li></ol></details>
+  <p class="risk">仅作情报记录，非金融建议；这是信用卡产品，须通过信用审批，存在17.49%–31.49%可变年利率等费用；CRO为波动较大的加密资产，奖励价值会随市价变化；请遵守当地法规与平台规则，切勿为刷奖励过度消费。</p>
+  <a class="go" href="https://crypto.com/eea/events/card-welcome-bonus" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="google cloud 免费试用：$300 额度 90 天 + 20+ 产品免费层">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Google Cloud 免费试用：$300 额度 90 天 + 20+ 产品免费层</h3>
+  <p class="value">$300 Welcome credit to spend over 90 days</p>
+  <p class="summary">新用户获 $300 Welcome 额度，90 天内可用于 Google Cloud 产品，试用期间不计费，同时可使用 20+ 产品的每月免费额度。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球</span></div>
+  <details><summary>参与条件</summary><p>仅限从未付费使用 Google Cloud、Google Maps Platform 或 Firebase 且从未注册过免费试用的新用户；注册需提供有效信用卡/借记卡（仅 $0-$1 临时预授权）；2026-11-16 起注册者 $300 额度不可用于 Gemini 平台/Vertex AI 服务及 AI Studio 的 Gemini API 费用；试用期内不可添加 GPU、不可用 Marketplace、不可申请配额提升、不可挖矿；90 天或额度用完后未升级则账户关闭，资源进入 30 天宽限期后永久删除。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 Google Cloud 控制台注册免费试用并验证付款方式</li><li>获得 $300 额度（90 天有效）</li><li>在额度与免费层内使用 Compute Engine 等产品</li><li>到期前升级为付费账户可保留资源与剩余有效额度</li></ol></details>
+  <p class="risk">仅作情报记录；需绑定付款方式，超出免费层/额度会产生费用，注意试用限制与到期删除规则。</p>
+  <a class="go" href="https://cloud.google.com/free/docs/cdn" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="oracle cloud free tier：$300 试用额度 + always free 永久免费资源">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Oracle Cloud Free Tier：$300 试用额度 + Always Free 永久免费资源</h3>
+  <p class="value">US$300 cloud credit for 30 days + Always Free services for an unlimited period</p>
+  <p class="summary">新用户获 $300 云额度 30 天试用，另享 Always Free 资源无限期使用，包括 Arm Ampere A1 计算、AMD 微型实例、200GB 块存储、20GB 对象存储、2 个 Autonomous 数据库与每月 10TB 出站流量。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（提供商业 OCI 服务的地区）</span></div>
+  <details><summary>参与条件</summary><p>每人仅限一个免费试用/Always Free 账户，禁止多开；注册需提供信用卡/借记卡作身份验证（仅临时预授权，不实际扣费）；Always Free 资源仅限注册时选定的 home region；闲置 30 天以上账户可能被视为放弃而暂停或终止；2026 年 6 月后 Arm 额度调整为 2 OCPU / 12GB（以官方文档当前数值为准），闲置实例可能被回收。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 Oracle Cloud 官网注册 Free Tier 账户并完成身份验证</li><li>获得 $300 额度（30 天有效）并开通 Always Free 资源</li><li>在 home region 内创建实例与存储</li><li>30 天后可继续使用 Always Free 资源或升级为 Pay As You Go</li></ol></details>
+  <p class="risk">仅作情报记录；需绑定银行卡，超额使用会产生费用，注意容量限制与闲置回收规则。</p>
+  <a class="go" href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm?Highlight=always" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="chase total checking 新户奖励 $400">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 90 分</span></div>
+  <h3>Chase Total Checking 新户奖励 $400</h3>
+  <p class="value">$400 bonus</p>
+  <p class="summary">新开 Chase Total Checking 账户，90天内累计直接存款满 $1,000 可得 $400 奖励，15天内到账。</p>
+  <div class="meta"><span>截止：2027-01-27</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限新 Chase 支票客户；90天内无已关闭 Chase 支票账户、3年内无负余额关闭记录；每两年只能获得一次新户开户奖励；$15/月服务费，月直接存款 $500+ 或日均余额 $1,500+ 可免；Zelle、支票存款、外部转账不算直接存款。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 Chase 官网优惠页在线开户或索取优惠码到分行开户</li><li>90天内完成累计 $1,000+ 合格直接存款</li><li>满足条件后 15 天内收到 $400 奖励</li></ol></details>
+  <p class="risk">仅作情报记录，不构成金融建议；开户需通过美国身份与地址审核，注意当地法规与平台规则，奖金可能需报税。</p>
+  <a class="go" href="https://www.chase.com/personal/offers/chase-total-checking-account-offer" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ai" data-title="google ai pro 学生免费 1 年（gemini）">
+  <div class="card-top"><span class="badge">AI 订阅</span><span class="score">价值 90 分</span></div>
+  <h3>Google AI Pro 学生免费 1 年（Gemini）</h3>
+  <p class="value">Google AI Pro 免费 1 年（原价 $19.99/月）</p>
+  <p class="summary">符合条件的美国高校学生可免费获得 12 个月 Google AI Pro（含 Gemini 4x 用量上限、5TB 存储、Gemini Spark 与 Gemini Omni）；美国以外 140+ 市场为 Google AI Plus 免费 1 年。需在 2026-12-31 前领取，到期自动按 $19.99/月续费。</p>
+  <div class="meta"><span>截止：2026-12-31</span><span>地区：美国；140+ 其他市场（Google AI Plus 免费一年）</span></div>
+  <details><summary>参与条件</summary><p>仅限 18 岁以上美国高校在读学生，SheerID 验证在读身份，每年需重新验证；需绑定有效支付方式；到期自动按 $19.99/月续费，可随时取消；不可使用学校 Workspace for Education 账号，不可为 Google 家庭群组成员；加拿大、阿尔巴尼亚、玻利维亚、中国香港、中国澳门、突尼斯等地不适用本优惠（部分市场改为 Google AI Plus 免费一年）。</p></details>
+  <details><summary>领取步骤</summary><ol><li>使用个人 Google 账号登录（非学校账号）</li><li>打开 gemini.google/students，点击 Claim Free Student Plan</li><li>通过 SheerID 完成在读身份验证</li><li>添加有效支付方式，确认 12 个月 $0 后开通</li><li>在免费期结束前设置取消提醒，避免自动续费</li></ol></details>
+  <p class="risk">仅作情报记录：免费期结束后自动扣费 $19.99/月，请务必在到期前取消；以页面实际显示的资格与价格为准，不同国家/地区方案不同。</p>
+  <a class="go" href="https://gemini.google/students" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="vultr 新用户 $250 免费额度（30 天）">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Vultr 新用户 $250 免费额度（30 天）</h3>
+  <p class="value">Try Vultr for free with $250 free credit</p>
+  <p class="summary">Vultr 官网优惠券页确认：新用户可领 $250 免费额度（另有 $200/$300 档），有效期最长 30 天。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球</span></div>
+  <details><summary>参与条件</summary><p>仅限新客户；额度仅适用于部分产品，不可与其他优惠叠加；免费额度有效期最长 30 天；部署前须添加账单信息；另有 $200/$300 档优惠码与首存 1:1 匹配（最高 $100）可选其一</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开 Vultr 优惠券页选择 $250 额度优惠</li><li>注册新账户</li><li>添加支付方式</li><li>确认账单页额度到账后再部署云服务器</li><li>30 天内用完额度</li></ol></details>
+  <p class="risk">仅作情报记录；额度过期后运行中的实例按标准价计费，推广额度不可提现、不可退款；请勿用于违规用途。</p>
+  <a class="go" href="https://www.vultr.com/coupons/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="digitalocean 新用户 $200 免费额度（60 天）">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>DigitalOcean 新用户 $200 免费额度（60 天）</h3>
+  <p class="value">$200 in credit for your first 60 days</p>
+  <p class="summary">DigitalOcean 官网试用页确认：新用户注册即得 $200 额度，60 天内可用于 Droplets、数据库、Kubernetes 等全部产品。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球</span></div>
+  <details><summary>参与条件</summary><p>仅限从未成为 DigitalOcean 付费客户、从未领过免费试用的新客户；须绑定有效信用卡（仅身份验证，试用期内不扣费）；额度须在 60 天内用完，超额部分按标准价扣卡；挖矿等用途不适用</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开 DigitalOcean 试用页注册新账户</li><li>添加信用卡或 PayPal 验证身份</li><li>$200 额度自动到账</li><li>60 天内创建 Droplets、数据库、Kubernetes 等资源</li><li>到期前删除资源以免自动扣费</li></ol></details>
+  <p class="risk">仅作情报记录；60 天后剩余资源按标准价计费，务必提前删除或设置账单提醒；请勿用于违规用途。</p>
+  <a class="go" href="https://try.digitalocean.com/learn-kubernetes/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="pnc virtual wallet 开户奖励最高 $400">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 90 分</span></div>
+  <h3>PNC Virtual Wallet 开户奖励最高 $400</h3>
+  <p class="value">Earn up to $400 with a new Virtual Wallet with Performance Select</p>
+  <p class="summary">PNC 官网确认：2026-09-01 至 2027-01-07，新客户开 Virtual Wallet 并在 60 天内收到合资格直接存款，最高得 $400。</p>
+  <div class="meta"><span>截止：2027-01-07</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限新客户（现有 PNC 个人支票账户持有人、过去 12 个月内关过户、过去 24 个月内领过 PNC 奖励者不符合）；2027-01-07 前开户；60 天内收到合资格直接存款：Virtual Wallet 累计 $500+ 得 $100，Virtual Wallet with Performance Select 累计 $5,000+ 得 $400；Performance Select 月费 $25（满足条件可免）</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 PNC 官网优惠页在线开户或持优惠码到分行开户</li><li>60 天内设置工资/养老金等合资格直接存款到 Spend 账户</li><li>达标后 60–90 天内奖励到账</li></ol></details>
+  <p class="risk">仅作情报记录，非金融建议；奖金可能需报税，注意美国当地法规与 PNC 条款。</p>
+  <a class="go" href="https://www.pnc.com/en/personal-banking/banking/checking/bonus-offer.html" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="wells fargo everyday checking 新客户奖励 $325">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 90 分</span></div>
+  <h3>Wells Fargo Everyday Checking 新客户奖励 $325</h3>
+  <p class="value">Earn a $325 new checking customer bonus</p>
+  <p class="summary">Wells Fargo 官网优惠页确认：新客户开 Everyday Checking 并在 90 天内收到 $1,000+ 直接存款，得 $325 奖励，截至 2027-01-12。</p>
+  <div class="meta"><span>截止：2027-01-12</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限 Wells Fargo 新支票客户（主账户持有人）；须用优惠码在 2027-01-12 前开户；开户后 90 天内收到 $1,000+ 合资格直接存款；最低开户存款 $25；Everyday Checking 月费 $15（满足条件可免）；过去 12 个月内领过 Wells Fargo 支票奖励者不符合</p></details>
+  <details><summary>领取步骤</summary><ol><li>在优惠页获取优惠码并在线开立 Everyday Checking 账户（最低存 $25）</li><li>90 天内设置并收到累计 $1,000+ 合资格直接存款</li><li>保持账户正余额</li><li>达标后 30 天内 $325 到账</li></ol></details>
+  <p class="risk">仅作情报记录，非金融建议；奖金可能需报税，注意美国当地法规与 Wells Fargo 条款。</p>
+  <a class="go" href="https://accountoffers.wellsfargo.com/denovo23/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ucard" data-title="discover it cash back 新卡：首 3 个月消费 $500 得 $200 返现 + 首年返现翻倍">
+  <div class="card-top"><span class="badge">虚拟卡</span><span class="score">价值 90 分</span></div>
+  <h3>Discover it Cash Back 新卡：首 3 个月消费 $500 得 $200 返现 + 首年返现翻倍</h3>
+  <p class="value">Receive a $200 statement credit when you spend $500 in the first 3 months + Unlimited Cashback Match</p>
+  <p class="summary">Discover 官网与 Capital One 新闻稿确认：新卡首 3 个月消费 $500 得 $200 返现，另享首年无限返现翻倍，$0 年费。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限新卡会员；开户后首 3 个月内消费满 $500 得 $200 账单返现；首年全部返现自动翻倍（$200 迎新返现不参与翻倍）；过去 48 个月内领过同产品迎新奖励者可能不符合；需良好/优秀信用记录；每季度轮换类别 5% 返现需激活、每季度上限 $1,500 消费</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 Discover 官网申请 Discover it Cash Back 卡</li><li>获批后 3 个月内消费满 $500</li><li>$200 返现于 2 个账单周期内到账</li><li>首年结束时全部返现自动翻倍</li></ol></details>
+  <p class="risk">仅作情报记录，非金融建议；信用卡需按时还款、避免利息，注意美国当地法规与 Discover/Capital One 条款；$0 年费。</p>
+  <a class="go" href="https://www.discover.com/credit-cards/cash-back/it-card.html" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="aws free tier 新版免费计划：新客户最高 $200 额度（6 个月）">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>AWS Free Tier 新版免费计划：新客户最高 $200 额度（6 个月）</h3>
+  <p class="value">Get up to $200 in credits for new customers — $100 immediately, up to $100 more</p>
+  <p class="summary">创建新的 AWS 免费账户立即得 $100 额度，探索关键服务最多再得 $100，6 个月内合计最高 $200；账户在开户 6 个月后或额度用完时自动关闭，除非转为付费计划否则不收费。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球</span></div>
+  <details><summary>参与条件</summary><p>仅限新客户；免费计划仅限部分服务，6 个月到期或额度耗尽后账户自动关闭；不升级为付费计划不会被收费，但付费专属服务需激活付费计划；注意旧版 12 个月免费层（EC2 每月 750 小时 t2/t3.micro 等）已被新版免费计划取代，以官网当前页面为准。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 aws.amazon.com/free 创建免费账户</li><li>立即获得 $100 额度</li><li>按官网指引探索关键服务以解锁额外最高 $100 额度</li><li>6 个月内或额度用完前使用，决定是否转为付费计划</li></ol></details>
+  <p class="risk">仅作情报记录；免费计划外或超额使用需付费，务必设置账单提醒/预算告警；请勿用于违规用途，注意 AWS 服务条款。</p>
+  <a class="go" href="https://aws.amazon.com/free/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="google cloud free trial：$300 免费额度（90 天）+ 20+ 永久免费产品">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Google Cloud Free Trial：$300 免费额度（90 天）+ 20+ 永久免费产品</h3>
+  <p class="value">$300 in free credit to spend over 90 days</p>
+  <p class="summary">从未付费的新用户注册即得 $300 Welcome credit，90 天内可用于 Compute Engine 等 20+ 热门产品，试用期间不收费；同时可使用每月限额内的 Free Tier 产品。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球</span></div>
+  <details><summary>参与条件</summary><p>仅限从未成为 Google Cloud、Google Maps Platform 或 Firebase 付费用户、且从未注册过免费试用者；注册须提供有效信用卡/支付方式（仅身份验证，$0–$1 临时预授权）；试用期内不能加 GPU、不能用 Marketplace、不能申请配额提升、不能创建 Windows Server 实例；2026 年 11 月 16 日起注册者 $300 额度不能用于 Gemini 平台（Vertex AI）服务，也不能用于 AI Studio 的 Gemini API；90 天到期或额度用完后未升级则账户关闭、资源停止，30 天宽限期后永久删除。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 Google Cloud 官网注册免费试用并验证支付方式</li><li>获得 $300 额度（90 天有效）并创建项目</li><li>在额度内使用 Compute Engine 等产品</li><li>到期前决定是否升级为付费账单账户以保留资源</li></ol></details>
+  <p class="risk">仅作情报记录；超额使用会在升级后按标准价计费；禁止在试用期内挖矿等违规用途；请勿将生产数据只放在试用账户里。</p>
+  <a class="go" href="https://cloud.google.com/free/docs/free-cloud-features" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="crypto" data-title="binance earn 新用户 usdt 灵活产品最高 35% apr（7 天）">
+  <div class="card-top"><span class="badge">加密货币</span><span class="score">价值 90 分</span></div>
+  <h3>Binance Earn 新用户 USDT 灵活产品最高 35% APR（7 天）</h3>
+  <p class="value">up to 35% APR for 7 days</p>
+  <p class="summary">Binance 2026-12-09 官方公告：2026-11-23 至 2027-01-31，新用户订阅 USDT Flexible Products 可享最高 35% APR（含 Bonus Tiered APR），为期 7 天；同期 USDC Flexible 最高 4.5% APR 至 2026-12-11。</p>
+  <div class="meta"><span>截止：2027-01-31</span><span>地区：Binance 支持地区（部分地区不可用）</span></div>
+  <details><summary>参与条件</summary><p>仅限 2026-11-23 12:00 UTC 后注册并完成身份验证的新用户；需订阅 USDT Flexible Products；先到先得，APR 可随时调整；部分地区可能不可用。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 Binance 注册新账号并完成身份验证</li><li>打开 Earn / Simple Earn，订阅 USDT Flexible Products</li><li>持有 7 天，查看奖励到账情况</li></ol></details>
+  <p class="risk">仅作情报记录，非投资建议；APR 为预估、可变动，加密资产价格波动大，注意当地法规与平台规则。</p>
+  <a class="go" href="https://www.binance.com/en/support/announcement/detail/f9f1ad60297c42bd8e01fe35ba4b536a" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ai" data-title="google ai pro 学生免费 12 个月">
+  <div class="card-top"><span class="badge">AI 订阅</span><span class="score">价值 90 分</span></div>
+  <h3>Google AI Pro 学生免费 12 个月</h3>
+  <p class="value">免费 12 个月 Google AI Pro（原价 $19.99/月）</p>
+  <p class="summary">美国在读大学生经 SheerID 验证后可免费获得 12 个月 Google AI Pro（含 Gemini Pro 模型、5TB 存储）；美国以外部分国家/地区为免费 1 年 Google AI Plus；2026-12-31 前须领取，之后自动按 $19.99/月续费。</p>
+  <div class="meta"><span>截止：2026-12-31</span><span>地区：美国；其他支持 Google AI 的国家/地区（非 Pro 版为 AI Plus）</span></div>
+  <details><summary>参与条件</summary><p>须年满 18 岁、在读大学生、个人 Google 账号、SheerID 验证、需绑定有效支付方式；加拿大、阿尔巴尼亚、玻利维亚、中国香港、中国澳门、突尼斯被排除；免费期结束后自动扣费，须提前取消。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开 one.google.com/ai-student</li><li>用个人 Google 账号登录</li><li>选择学生优惠</li><li>通过 SheerID 验证学生身份</li><li>添加支付方式并领取</li></ol></details>
+  <p class="risk">仅作情报记录；免费期结束后自动按 $19.99/月续费，务必设置取消提醒；以 Google 官方页面条款为准。</p>
+  <a class="go" href="https://one.google.com/ai-student" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="aws free tier新客户最高$200额度（6个月）">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>AWS Free Tier新客户最高$200额度（6个月）</h3>
+  <p class="value">Up to $200 in credits</p>
+  <p class="summary">AWS新客户免费层：注册得$100，探索任务再得最多$100，合计最高$200，6个月内有效。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球</span></div>
+  <details><summary>参与条件</summary><p>仅限从未有过AWS账号的新客户；注册时可免信用卡（新流程），旧流程需卡验证（$1临时预授权）；额度6个月内有效或用完即止，账号到期自动关闭。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开AWS免费层页创建新账号</li><li>注册即得$100额度</li><li>完成控制台探索任务最多再得$100</li><li>6个月内使用，另享30+服务常免费额度</li></ol></details>
+  <p class="risk">免费计划内不向信用卡收费，但须遵守免费计划限制；完成探索任务可再得最多$100额度，注意额度有效期。</p>
+  <a class="go" href="https://aws.amazon.com/free/free-tier-faqs" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="capital one 360 checking开户奖励$400（flash400）">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 90 分</span></div>
+  <h3>Capital One 360 Checking开户奖励$400（FLASH400）</h3>
+  <p class="value">$400 bonus with 360 Checking</p>
+  <p class="summary">Capital One新用户用FLASH400开360 Checking并在75天内完成2笔$500+直接存款，得$400奖金，账户无月费。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>2026年5月4日起用FLASH400开立360 Checking；75天内收到至少2笔各$500以上的合资格直接存款；2024年1月1日后持有过Capital One支票账户者不合资格；奖金最长135天内到账。</p></details>
+  <details><summary>领取步骤</summary><ol><li>用优惠码FLASH400开立360 Checking</li><li>75天内收到2笔各$500以上合资格直接存款</li><li>等待奖金到账（最长135天）</li></ol></details>
+  <p class="risk">仅作情报记录；优惠可随时终止，需以开户时官方条款为准，注意直接存款定义与当地税务规则。</p>
+  <a class="go" href="https://www.capitalone.com/bank/flash400/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ai" data-title="google ai pro学生免费1年（美国大学生，另有ai plus海外版）">
+  <div class="card-top"><span class="badge">AI 订阅</span><span class="score">价值 90 分</span></div>
+  <h3>Google AI Pro学生免费1年（美国大学生，另有AI Plus海外版）</h3>
+  <p class="value">Google AI Pro免费12个月（原价$19.99/月）</p>
+  <p class="summary">美国大学生免费得12个月Google AI Pro（含Gemini高限额、5TB存储），美国以外140+市场为AI Plus免费1年，须在2026-12-31前领取。</p>
+  <div class="meta"><span>截止：2026-12-31</span><span>地区：美国（AI Pro）；140+市场为AI Plus免费1年</span></div>
+  <details><summary>参与条件</summary><p>仅限美国高校在读学生，18岁以上，需SheerID验证学籍，使用个人Google账号并绑定有效支付方式；家庭组、学校Workspace账号、第三方订阅用户除外；到期后按$19.99/月自动续费，须提前取消。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开Google AI学生优惠页并用个人Google账号登录</li><li>通过SheerID验证在读学生身份</li><li>添加有效支付方式并完成领取</li><li>在免费期结束前决定是否取消，避免自动续费</li></ol></details>
+  <p class="risk">需绑定支付方式，到期自动续费，领取前请确认续费价并设好取消提醒。</p>
+  <a class="go" href="https://support.google.com/googleone/thread/460703251" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="oracle cloud always free：2核12g arm永久免费+$300试用额度">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Oracle Cloud Always Free：2核12G Arm永久免费+$300试用额度</h3>
+  <p class="value">$300云额度（30天）+ Always Free永久免费：Arm 2 OCPU/12GB、2台AMD微型机、200GB块存储、10TB出站流量</p>
+  <p class="summary">Oracle官方：Always Free永久免费2核12G Arm实例，另送$300额度30天试用。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（Oracle云商业服务地区）</span></div>
+  <details><summary>参与条件</summary><p>每人仅限一个免费账号，需信用卡/借记卡验证身份；Always Free资源仅限注册时选定的主区域；闲置实例（7天CPU/网络/内存使用率低于20%）可能被回收；Arm容量常紧张</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开Oracle Cloud Free Tier页注册账号</li><li>完成身份与卡片验证</li><li>在主区域创建Always Free规格实例（Arm合计不超过2 OCPU/12GB）</li></ol></details>
+  <p class="risk">需绑卡验证，超免费额度会产生费用；闲置实例可能被回收，勿存放重要数据无备份。</p>
+  <a class="go" href="https://www.oracle.com/cloud/free/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="google cloud 免费试用：$300 额度（90 天）">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Google Cloud 免费试用：$300 额度（90 天）</h3>
+  <p class="value">$300 欢迎额度（90 天有效）</p>
+  <p class="summary">Google Cloud 免费试用：新用户可获得 $300 欢迎额度，90 天内用于多数 Google Cloud 产品，试用期内不扣费，并可同时使用免费层级。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球</span></div>
+  <details><summary>参与条件</summary><p>仅限从未付费使用过 Google Cloud、Google Maps Platform 或 Firebase 的新用户，且未曾注册过免费试用；注册时需提供有效信用卡或付款方式（试用期内不扣费）；$300 额度不可用于部分 Gemini 平台服务</p></details>
+  <details><summary>领取步骤</summary><ol><li>访问 Google Cloud 免费试用页注册</li><li>提供有效付款方式验证身份</li><li>获得 $300 欢迎额度（90 天有效）并可同时使用免费层级产品</li><li>90 天内用完额度或到期前决定是否升级付费账号</li></ol></details>
+  <p class="risk">90 天或额度用完后试用账号将关闭，未升级为付费账号则资源会被停止；升级后超出额度的用量会收费。</p>
+  <a class="go" href="https://cloud.google.com/free/docs/gcp-free-tier/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="crypto" data-title="币安新用户专享：usdt 灵活理财额外 35% 年化（7 天）">
+  <div class="card-top"><span class="badge">加密货币</span><span class="score">价值 90 分</span></div>
+  <h3>币安新用户专享：USDT 灵活理财额外 35% 年化（7 天）</h3>
+  <p class="value">首 200 USDT 额外 35% 年化 7 天（约 1.34 USDT）</p>
+  <p class="summary">币安新用户申购 USDT 灵活理财产品，首 200 USDT 可在实时年化基础上额外享受 35% 年化奖励 7 天，满额约合 1.34 USDT 额外收益，活动至 2027 年 1 月 31 日。</p>
+  <div class="meta"><span>截止：2027-01-31</span><span>地区：全球（部分司法管辖区除外）</span></div>
+  <details><summary>参与条件</summary><p>仅限 2026 年 11 月 23 日 12:00 UTC 之后注册并完成身份验证的新用户；需先完成至少等值 $1 的首次入金或购币；奖励仅适用于首 200 USDT、为期 7 天；部分地区不可用</p></details>
+  <details><summary>领取步骤</summary><ol><li>注册币安账号并完成身份验证</li><li>完成至少等值 $1 的首次入金或购币</li><li>进入 Simple Earn 搜索 USDT</li><li>选择 Flexible 产品并申购，额外年化奖励持续 7 天</li></ol></details>
+  <p class="risk">仅作情报记录，不构成投资建议；加密资产价格波动大，注意当地法规与平台规则；APR 为预估值，实际收益可能不同。</p>
+  <a class="go" href="https://www.binance.com/en/support/announcement/detail/b9738c47408844a6a5545d7623eb394e" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ai" data-title="google gemini 学生优惠：google ai pro 免费 12 个月">
+  <div class="card-top"><span class="badge">AI 订阅</span><span class="score">价值 90 分</span></div>
+  <h3>Google Gemini 学生优惠：Google AI Pro 免费 12 个月</h3>
+  <p class="value">12 个月免费 Google AI Pro，价值 $239.88</p>
+  <p class="summary">符合条件的美国大学生可免费获得 12 个月 Google AI Pro（含 Gemini 4 倍用量上限、5TB 存储、Gemini Spark），原价 $19.99/月，需在 2026 年 12 月 31 日前领取。</p>
+  <div class="meta"><span>截止：2026-12-31</span><span>地区：美国（AI Pro）；美国以外 140+ 市场（AI Plus）</span></div>
+  <details><summary>参与条件</summary><p>仅限美国在读大学生，18岁以上；需通过 SheerID 验证学籍；注册时需绑定有效付款方式；加拿大、阿尔巴尼亚、玻利维亚、中国香港、中国澳门、突尼斯除外；美国以外学生对应为 Google AI Plus 免费一年</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开 Google Gemini 学生页</li><li>点击 Claim Free Student Plan</li><li>通过 SheerID 验证在读学生身份</li><li>添加有效付款方式后激活 12 个月免费期</li></ol></details>
+  <p class="risk">12 个月后自动按 $19.99/月扣费，务必提前取消；需绑定付款方式。</p>
+  <a class="go" href="https://gemini.google/us/students/?hl=en" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="microsoft azure 免费账户：$200 额度（30天）+ 12个月免费服务 + 65+ 永久免费服务">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Microsoft Azure 免费账户：$200 额度（30天）+ 12个月免费服务 + 65+ 永久免费服务</h3>
+  <p class="value">Get free services and a $200 credit to explore Azure for up to 30 days</p>
+  <p class="summary">Azure 官网确认：新客户 $200/30天 + 12个月免费服务 + 65+ 永久免费服务。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（不含主权云区域）</span></div>
+  <details><summary>参与条件</summary><p>仅限从未领取过 Azure 免费账户/$200 额度的新客户，每位新客户限一个；注册需手机号、信用卡/借记卡（非预付卡）及 Microsoft 或 GitHub 账户，验证时可能有 $1 临时预授权（后撤销）；$200 额度30天内有效，用完或30天到期后需转按量付费才能继续使用免费服务；12个月免费服务自开户起计；不包括主权云（美国政府、Azure 中国、德国）产品</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 Azure 官网注册免费账户并完成手机号与支付卡验证</li><li>获得 $200 额度（30天有效）</li><li>在额度与免费服务额度内试用 Azure 服务</li><li>30天内或额度用完前决定是否转为按量付费</li></ol></details>
+  <p class="risk">仅作情报记录；转按量付费后超出免费额度会产生账单，需注意消费上限与账单，注册需绑定支付卡。</p>
+  <a class="go" href="https://azure.microsoft.com/pricing/purchase-options/azure-account?cid=msft_learn_nav_5d034e19-3b2f-38fd-8119-0ce2b7f4c82a" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="oracle cloud free tier：$300 试用额度（30天）+ always free 永久免费资源">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Oracle Cloud Free Tier：$300 试用额度（30天）+ Always Free 永久免费资源</h3>
+  <p class="value">Start with a US$300 cloud credit (30 days) + Always Free services for an unlimited period; Arm Ampere A1: 1,500 OCPU hours and 9,000 GB hours per month (2 OCPUs and 12 GB)</p>
+  <p class="summary">Oracle 官网确认：$300/30天试用 + 永久免费层，现为 2 OCPU/12GB Arm（2026年6月由 4 OCPU/24GB 下调）。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（商业 OCI 服务可用地区，$300 额度仅限部分国家）</span></div>
+  <details><summary>参与条件</summary><p>每人限一个免费试用/Always Free 账户；注册需信用卡/借记卡验证；$300 额度30天内用完或到期即失效；Always Free 资源无期限但仅限主区域（home region），包括 2 台 AMD 微型 VM、Arm A1 合计 2 OCPU/12GB、200GB 块存储、20GB 对象存储、2 个自治数据库、10TB/月出站流量等；7天内 CPU/网络/内存使用率持续低于20% 的闲置实例可能被回收；Arm 容量常紧张</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 Oracle Cloud Free Tier 官网注册账户并完成信用卡验证</li><li>选择主区域（home region）</li><li>在 $300 额度30天有效期内试用 OCI 服务</li><li>在 Always Free 额度内创建 A1/AMD 实例、存储与数据库，长期免费使用</li></ol></details>
+  <p class="risk">仅作情报记录；超出免费额度会按量计费，需注意账单与闲置回收规则，注册需绑定支付卡。</p>
+  <a class="go" href="https://www.oracle.com/middleeast/cloud/free/?source=:ow:o:s:nav:062520GlobalNavProductsLang_en&amp;intcmp=:ow:o:s:nav:062520GlobalNavProductsLang_en" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="mercury 商业账户推荐奖励 $250（推荐人与被推荐人各得 $250）">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 90 分</span></div>
+  <h3>Mercury 商业账户推荐奖励 $250（推荐人与被推荐人各得 $250）</h3>
+  <p class="value">You&#x27;ll each get $250 when your referral deposits $10,000 within their first 90 days</p>
+  <p class="summary">Mercury 官方帮助中心确认，商业账户推荐双方各得 $250，需 $10,000 存款，未注明截止日。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>被推荐人须为 Mercury 全新客户（无商业或个人账户），通过现有客户的专属推荐链接开立商业账户；开户后90天内存入并维持至少 $10,000 余额至少一个完整工作日/日历日；不可推荐自己拥有的企业；Mercury 是金融科技公司而非银行，银行服务由 Choice Financial Group 和 Column N.A.（FDIC 成员）提供；奖金可能出具 1099-MISC，需报税</p></details>
+  <details><summary>领取步骤</summary><ol><li>从现有 Mercury 客户处获取专属推荐链接</li><li>通过该链接申请开立 Mercury 商业账户</li><li>开户后90天内存入至少 $10,000 并维持至少一个完整工作日</li><li>达标后领取 $250，推荐人亦得 $250</li></ol></details>
+  <p class="risk">仅作情报记录，非投资/理财建议；Mercury 非银行，需注意美国当地法规与平台条款，$10,000 存款门槛较高。</p>
+  <a class="go" href="https://support.mercury.com/hc/en-us/articles/28772343724308-Earning-referral-bonuses-for-Mercury-business-accounts" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ucard" data-title="payoneer 推荐奖励：双方各得 250 美元（需 3 万美元合规支出）">
+  <div class="card-top"><span class="badge">虚拟卡</span><span class="score">价值 90 分</span></div>
+  <h3>Payoneer 推荐奖励：双方各得 250 美元（需 3 万美元合规支出）</h3>
+  <p class="value">you and the person who recommended you could both receive $250</p>
+  <p class="summary">Payoneer 官网推荐页：现行 Refer Your Network 计划下，被邀请人在 150 天内完成 3 万美元合规对外交易，双方各得 250 美元；旧 25 美元计划已作废。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（190+ 国家和地区，面向企业与自由职业者）</span></div>
+  <details><summary>参与条件</summary><p>仅限面向企业/销售商品或服务的个人（非普通消费者开户奖励）；被邀请人须通过推荐链接注册，并在开户后 150 天内完成 30,000 美元的合规对外交易（银行提现、Payoneer 网络外付款、卡消费等）；达标后双方各得 250 美元；旧的“收款满 1,000 美元得 25 美元”计划已终止作废；土耳其用户不可参与；以 Refer Your Network 条款为准</p></details>
+  <details><summary>领取步骤</summary><ol><li>通过推荐链接注册 Payoneer 账户并完成企业/身份审核</li><li>在开户后 150 天内完成 30,000 美元合规对外交易</li><li>达标后双方各获得 250 美元奖励至 Payoneer 美元余额</li><li>Payoneer 卡需另行申请，须先收款满 100 美元才有资格</li></ol></details>
+  <p class="risk">仅作情报记录；门槛很高（3 万美元支出/150 天），普通用户难以达标，切勿为拿奖励而虚构交易；请注意当地法规与 Payoneer 平台规则。</p>
+  <a class="go" href="https://www.payoneer.com/raf/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ucard" data-title="crypto.com visa signature 信用卡迎新奖励：最高 300 美元 cro">
+  <div class="card-top"><span class="badge">虚拟卡</span><span class="score">价值 90 分</span></div>
+  <h3>Crypto.com Visa Signature 信用卡迎新奖励：最高 300 美元 CRO</h3>
+  <p class="value">Earn up to $300 in CRO（Midnight 档消费 $1,500 得 $100；Ruby 档消费 $2,000 得 $200；Indigo/Jade/Icy/Rose/Obsidian 档消费 $5,000 得 $300）</p>
+  <p class="summary">Crypto.com 官网活动页（2026-12-07 更新，已延期至 2027 年 3 月 31 日）：新卡用户 90 天内达标消费，最高可得 300 美元等值 CRO，另享 1.5%–6% 消费返 CRO。</p>
+  <div class="meta"><span>截止：2027-03-31</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限新开 Crypto.com Visa Signature 信用卡持卡人且加入 Level Up 计划；须在开户后 90 天内达到对应档位的合格消费；高档位需订阅或锁仓 CRO 12 个月（不愿订阅/锁仓可选 Basic 档）；奖励在活动窗口结束后最多 7 天内发放；CRO 按发放时汇率折算；须通过信用审批；发卡行为 Comenity Capital Bank</p></details>
+  <details><summary>领取步骤</summary><ol><li>注册或登录 Crypto.com App</li><li>开立 Crypto.com Visa Signature 信用卡并加入 Level Up 计划</li><li>在开户后 90 天内完成对应档位的合格消费</li><li>等待奖励在窗口结束后 7 天内发放至账户</li></ol></details>
+  <p class="risk">仅作情报记录，非投资或办卡建议；CRO 价值会波动，信用卡涉及年利率、费用与信用审批，请注意当地法规与 Crypto.com 平台规则。</p>
+  <a class="go" href="https://crypto.com/us/events/card-welcome-bonus" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="oracle cloud free tier：always free 永久免费服务器 + $300 试用额度">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Oracle Cloud Free Tier：Always Free 永久免费服务器 + $300 试用额度</h3>
+  <p class="value">Get Always Free services and a US$300 cloud credit for 30 days；Always Free资源 available for an unlimited period of time</p>
+  <p class="summary">注册即得$300云额度（30天内有效）+不限期的Always Free资源：Ampere A1 ARM实例（2 OCPU/12GB）、2台AMD微型实例、200GB块存储、每月10TB出站流量、2个20GB自治数据库等。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（所有提供商业OCI服务的区域）</span></div>
+  <details><summary>参与条件</summary><p>每人仅限一个免费账户；注册需信用卡验证身份（仅作临时授权，不升级付费账户不扣费）；Always Free资源仅限注册时选定的home region（不可更改）；热门区域Ampere容量常不足；7天内CPU/网络/内存95分位利用率均低于20%的闲置实例可能被回收。</p></details>
+  <details><summary>领取步骤</summary><ol><li>访问Oracle Cloud免费套餐页注册账号并完成信用卡验证</li><li>选择home region（之后不可更改）</li><li>在控制台Compute → Instances创建实例，选择Ampere VM.Standard.A1.Flex形状（2 OCPU/12GB以内）</li><li>配置系统镜像与防火墙后启动使用</li></ol></details>
+  <p class="risk">仅作情报记录；超出免费额度或误建付费资源会产生费用，请设置预算告警并仔细核对账单。</p>
+  <a class="go" href="https://www.oracle.com/europe/cloud/free/faq/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="mercury 商业账户推荐奖励 $250（双方各得）">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 90 分</span></div>
+  <h3>Mercury 商业账户推荐奖励 $250（双方各得）</h3>
+  <p class="value">When you deposit $10K within your first 90 days, you earn $250 cash for you and your referrer</p>
+  <p class="summary">经现有客户推荐链接开设Mercury商业账户，90天内存入$10,000并维持至少一个完整日，新客户与推荐人各得$250现金。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：美国（公司须在美国或美国领地注册）</span></div>
+  <details><summary>参与条件</summary><p>仅限美国注册的公司账户（需公司注册文件 + IRS EIN + 实际控制人身份证件）；必须通过推荐链接申请，直接官网注册无奖励；$10,000须在开户后90天内存入并维持至少一个完整日；Mercury是金融科技公司而非银行，资金由Choice Financial Group与Column N.A.（FDIC成员）持有；奖金可能需纳税。</p></details>
+  <details><summary>领取步骤</summary><ol><li>通过现有Mercury客户的推荐链接进入申请页</li><li>提交公司注册文件、EIN文件与身份证明完成开户</li><li>90天内存入至少$10,000并维持至少一个完整日</li><li>保持账户正常状态直至奖金发放</li></ol></details>
+  <p class="risk">仅作情报记录，不构成金融建议；注意当地法规与平台规则，Mercury本身不是银行，开户前请阅读Mercury Referred Customer Agreement。</p>
+  <a class="go" href="https://mercury.com/r/decbytes" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ai" data-title="google ai pro 学生免费一年（美国）；美国以外为 google ai plus 免费一年">
+  <div class="card-top"><span class="badge">AI 订阅</span><span class="score">价值 90 分</span></div>
+  <h3>Google AI Pro 学生免费一年（美国）；美国以外为 Google AI Plus 免费一年</h3>
+  <p class="value">Google AI Pro free for 1 year；Google AI Plus at no charge for 1 year</p>
+  <p class="summary">符合条件的大学生可免费获得1年 Google AI Pro（美国，含 Gemini 更高用量、5TB 存储）或1年 Google AI Plus（140+国家，400GB 存储）；须在2026-12-31前领取，期满后按$19.99/月自动续费，除非取消。</p>
+  <div class="meta"><span>截止：2026-12-31</span><span>地区：美国（Google AI Pro），140+个国家/地区（Google AI Plus）</span></div>
+  <details><summary>参与条件</summary><p>须年满18岁、为认可高等院校全日制在读学生、通过SheerID验证、个人Google账号、需提供有效支付方式；加拿大等6个地区被排除；学校发放的Workspace for Education账号不可用；期满自动按标准价续费。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开 Google One 学生计划官方页</li><li>用个人Google账号登录</li><li>通过SheerID验证在读学生身份</li><li>添加有效支付方式并领取，确认显示12个月$0</li></ol></details>
+  <p class="risk">仅作情报记录；领取前请在结算页确认免费期与首次扣费日期，期满前记得取消以免自动续费。</p>
+  <a class="go" href="https://one.google.com/about/google-ai-plans/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="aws free tier：新用户最高$200额度（6个月）">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>AWS Free Tier：新用户最高$200额度（6个月）</h3>
+  <p class="value">最高$200免费额度（6个月）</p>
+  <p class="summary">AWS官方确认：新用户创建AWS免费套餐账号即得$100额度，完成探索任务（如部署Lambda、创建RDS等）可再赚最高$100，合计最高$200，免费计划持续6个月或额度用完为止；另有Lambda等永久免费额度。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（AWS服务地区）</span></div>
+  <details><summary>参与条件</summary><p>仅限新用户；免费计划6个月或额度用完即结束，不转付费计划不收费；部分新体验逐步推广，界面可能不同；超额使用可能收费。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开AWS Free Tier页面注册新账号</li><li>领取$100初始额度</li><li>在控制台完成探索任务赚取额外最高$100</li><li>6个月内使用额度并设置账单提醒</li></ol></details>
+  <p class="risk">仅作情报记录；超额使用可能产生费用，请设置预算提醒。</p>
+  <a class="go" href="https://aws.amazon.com/free/?all-free-tier.sort-by=item.additionalFields.SortRank&amp;all-free-tier.sort-order=asc&amp;awsf.Free%20Tier%20Types=*all&amp;awsf.Free%20Tier%20Categories=*all" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="google cloud免费试用：新用户$300额度90天">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Google Cloud免费试用：新用户$300额度90天</h3>
+  <p class="value">$300欢迎额度（90天）</p>
+  <p class="summary">Google Cloud官方文档：新用户注册Google Cloud免费试用可获得$300欢迎额度，90天内用于多数Google Cloud产品，期间不计费；另可使用免费套餐（20+产品每月免费额度）。仅限从未付费且未参加过试用的用户，注册须提供有效支付方式。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（Google Cloud服务地区）</span></div>
+  <details><summary>参与条件</summary><p>仅限新用户（从未付费使用Google Cloud/Maps/Firebase且未参加过试用）；须提供信用卡或有效支付方式；90天或额度用完即结束，未升级则资源停止。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开Google Cloud免费试用页</li><li>用Google账号注册并提供支付方式</li><li>创建免费试用账单账号（预载$300）</li><li>90天内使用额度，超额前决定是否升级付费</li></ol></details>
+  <p class="risk">仅作情报记录；超额使用可能产生费用，试用结束前请检查账单与资源状态。</p>
+  <a class="go" href="https://cloud.google.com/free/docs/free-cloud-features?authuser=9&amp;hl=pl" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ai" data-title="google gemini学生优惠：美国大学生1年免费google ai pro">
+  <div class="card-top"><span class="badge">AI 订阅</span><span class="score">价值 90 分</span></div>
+  <h3>Google Gemini学生优惠：美国大学生1年免费Google AI Pro</h3>
+  <p class="value">1年免费Google AI Pro（价值$19.99/月）</p>
+  <p class="summary">Google官方博客确认：符合条件的美国大学生可免费获得1年Google AI Pro（原价$19.99/月，含Gemini Spark、5TB存储）；美国以外140+市场为1年免费Google AI Plus。需在2026-12-31前领取，SheerID验证学生身份，需绑定有效支付方式，到期自动按$19.99/月续费。</p>
+  <div class="meta"><span>截止：2026-12-31</span><span>地区：美国；140+其他市场（不含加拿大等）</span></div>
+  <details><summary>参与条件</summary><p>18岁以上在读大学生，SheerID验证；美国为AI Pro，美国以外140+市场为AI Plus；加拿大、阿尔巴尼亚、玻利维亚、香港、澳门、突尼斯等被排除；需有效支付方式，到期自动续费，记得取消。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开Google学生优惠页 gemini.google.com/students</li><li>用个人Google账号登录</li><li>通过SheerID验证在读学生身份</li><li>添加有效支付方式并领取</li><li>在2026-12-31前完成领取，到期前取消可避免续费</li></ol></details>
+  <p class="risk">仅作情报记录；需绑定支付方式，到期会自动扣费，领取后请设好取消提醒。</p>
+  <a class="go" href="https://blog.google/innovation-and-ai/technology/google-ai-updates-august-2026/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="software" data-title="jetbrains student pack：全部 ide 免费一年">
+  <div class="card-top"><span class="badge">软件工具</span><span class="score">价值 90 分</span></div>
+  <h3>JetBrains Student Pack：全部 IDE 免费一年</h3>
+  <p class="value">免费All Products Pack（首年$299）</p>
+  <p class="summary">JetBrains Student Pack：学生免费得全部 JetBrains IDE（IntelliJ IDEA、PyCharm 等）一年期许可，可每年续期，另含 JetBrains Academy 课程。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球</span></div>
+  <details><summary>参与条件</summary><p>认证院校全日制在读学生（课程至少 1 年），大学邮箱、ISIC/ITIC 卡或 GitHub Student Pack 验证；仅限非商业教育用途，每年续期；AI Pro 不包含在学生包内，仅含 AI Free 与 30 天 AI Pro 试用。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开 JetBrains Student Pack 申请页</li><li>用大学邮箱、ISIC/ITIC 卡或 GitHub Student Pack 验证</li><li>激活免费教育许可</li><li>每年在 JetBrains 账号内续期</li></ol></details>
+  <p class="risk">学生许可不得用于兼职、实习或接单等商业用途；毕业后可享 40% 折扣 2 年；仅作情报记录。</p>
+  <a class="go" href="https://www.jetbrains.com/academy/student-pack/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="google cloud 免费试用：$300 额度 90 天">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 90 分</span></div>
+  <h3>Google Cloud 免费试用：$300 额度 90 天</h3>
+  <p class="value">$300试用额度</p>
+  <p class="summary">Google Cloud 免费试用：新客户得 $300 额度 90 天内使用，另享 20+ 产品永久免费额度。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球</span></div>
+  <details><summary>参与条件</summary><p>仅限从未付费使用过 Google Cloud / Maps Platform / Firebase 且未领过试用的新客户；注册需提供有效信用卡（试用期内不扣费）；额度 90 天内有效或用完即止，到期未升级则项目停用。</p></details>
+  <details><summary>领取步骤</summary><ol><li>用 Google 账号注册 Google Cloud</li><li>提供有效支付方式验证身份</li><li>领取 $300 试用额度并在 90 天内使用</li><li>试用结束后可选择升级或停用资源</li></ol></details>
+  <p class="risk">部分产品（如 Gemini 平台服务）不在试用额度适用范围；超额与升级后会产生费用，务必设预算提醒；仅作情报记录。</p>
+  <a class="go" href="https://cloud.google.com/free" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="bank" data-title="sofi 直接存款奖励：最高 $400">
+  <div class="card-top"><span class="badge">银行开户</span><span class="score">价值 90 分</span></div>
+  <h3>SoFi 直接存款奖励：最高 $400</h3>
+  <p class="value">最高$400直接存款奖励</p>
+  <p class="summary">SoFi 直接存款奖励：25 天内累计合格直接存款 $5,000+ 得 $400，$1,000+ 得 $50，活动至 2026-12-31。</p>
+  <div class="meta"><span>截止：2026-12-31</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限从未在 SoFi 设置过直接存款的新老用户；首笔合格直接存款 $1 起即启动 25 天统计期，25 天内累计直接存款 $1,000–$4,999.99 得 $50，$5,000+ 得 $400；仅雇主工资/政府福利类直接存款计入，自行转账不计。</p></details>
+  <details><summary>领取步骤</summary><ol><li>开设 SoFi Checking and Savings 账户</li><li>设置首笔合格直接存款</li><li>25 天内累计直接存款达 $5,000</li><li>达标后 7 个工作日内收到奖金</li></ol></details>
+  <p class="risk">仅作情报记录：奖金为应税收入；以 SoFi 官方页面当前条款为准，注意当地法规。</p>
+  <a class="go" href="https://www.sofi.com/signup/landing-register-v2/banking" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ucard" data-title="bybit card 迎新：充值满 100 usdt 得 10 usdt，首 30 天消费 10% 返现（上限 110 usdt）">
+  <div class="card-top"><span class="badge">虚拟卡</span><span class="score">价值 80 分</span></div>
+  <h3>Bybit Card 迎新：充值满 100 USDT 得 10 USDT，首 30 天消费 10% 返现（上限 110 USDT）</h3>
+  <p class="value">up to 120 USDT in rewards (10 USDT top-up airdrop + 10% cashback capped at 110 USDT in first 30 days)</p>
+  <p class="summary">从未充值过 Bybit 账户且从未持有 Bybit Card 的用户，办卡后 30 天内充值至少 100 USDT（或等值）可得 10 USDT 空投；首 30 天合资格消费享 10% 返现，上限 110 USDT；合计最高 120 USDT。此后卡片为 2%–10% 分级返现。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（以 Bybit Card 申请页显示的可用地区为准）</span></div>
+  <details><summary>参与条件</summary><p>仅限从未充值 Bybit 账户且从未持有 Bybit Card 的新用户；10 USDT 空投在标准风控期后发放；10% 返现仅适用于成功入账的合资格交易，部分商户类别和交易类型除外；奖励以 BTC/USDC/USDT 形式发放。</p></details>
+  <details><summary>领取步骤</summary><ol><li>在 Bybit App 内申请 Bybit Card（即时虚拟卡，可绑 Apple Pay / Google Wallet）</li><li>30 天内向 Bybit 账户充值至少 100 USDT 或等值资产</li><li>领取 10 USDT 空投</li><li>首 30 天内用卡消费，享 10% 返现（上限 110 USDT）</li></ol></details>
+  <p class="risk">仅作情报记录；返现以加密资产发放、价值会波动，部分商户类别除外；请注意当地法规与平台规则。</p>
+  <a class="go" href="https://www.bybit.com/en/press/post/bybit-launches-bybit-card-welcome-campaign-offering-up-to-120-usdt-in-rewards-for-new-users-and-first-time-cardholders-bltab38f06a14ef80d9" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ucard" data-title="bybit card 迎新：新持卡人首 30 天 10% 返现，最高 120 usdt">
+  <div class="card-top"><span class="badge">虚拟卡</span><span class="score">价值 80 分</span></div>
+  <h3>Bybit Card 迎新：新持卡人首 30 天 10% 返现，最高 120 USDT</h3>
+  <p class="value">Get 10% Cashback, Up to 120 USDT for your first 30 days</p>
+  <p class="summary">新 Bybit 持卡人首 30 天在餐饮、旅行、时尚等合规消费享 10% 返现，上限 120 USDT；日常分层返现为 2%–10%，无年费，支持虚拟卡与实体卡、Apple Pay/Google Pay。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（部分地区受限，如美国）</span></div>
+  <details><summary>参与条件</summary><p>仅限新 Bybit 持卡人；10% 返现仅适用于卡激活后首 30 天内成功入账的合规交易，部分商户类别与交易类型除外；返现按持卡人等级分层（日常 2%–10%，最高档需持有 MNT）；返现以奖励积分或 MNT 等加密资产发放；美国等部分地区可能受限，以 bybit.com/en/cards/ 为准。</p></details>
+  <details><summary>领取步骤</summary><ol><li>注册 Bybit 账户并完成身份验证</li><li>申请 Bybit Card（虚拟卡即时开通，可绑 Apple Pay/Google Pay）</li><li>在首 30 天内使用卡片进行合规消费</li><li>返现按等级发放至 Bybit 钱包</li></ol></details>
+  <p class="risk">仅作情报记录，非金融建议；返现以加密资产结算、价值随市场波动；请注意当地法规与 Bybit 平台规则。</p>
+  <a class="go" href="https://www.bybit.com/en/wiki/article/crypto-card-rewards-earn-max-cashback-2026/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="software" data-title="notion education plan：学生/教师免费得 plus">
+  <div class="card-top"><span class="badge">软件工具</span><span class="score">价值 80 分</span></div>
+  <h3>Notion Education Plan：学生/教师免费得 Plus</h3>
+  <p class="value">Plus 计划免费（原价 $10/月，按年付费）</p>
+  <p class="summary">在读学生与教师凭学校邮箱可免费获得 Notion Education Plan（相当于单人版 Plus）：无限页面与块、文件上传、30 天页面历史、最多 100 位访客，无固定截止日，每年用学校邮箱重新验证一次。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（WHED 名录高校）</span></div>
+  <details><summary>参与条件</summary><p>仅限 WHED 名录内认可高校的在读学生与教师，学校邮箱须为账号主邮箱（不接受学生证等其他证明）；K-12 学生与教师不适用；每邮箱仅可领取一次、仅限一个工作区；每年重新验证一次。</p></details>
+  <details><summary>领取步骤</summary><ol><li>用学校邮箱注册或将账号主邮箱改为学校邮箱</li><li>确保工作区为免费计划且仅 1 名成员</li><li>在桌面/网页端打开 Settings → Upgrade plan</li><li>选择 Get free education plan，系统识别学校后自动升级</li></ol></details>
+  <p class="risk">仅作情报记录：Notion AI 完整功能不在本计划内（仅含试用额度），以 Notion 官方定价页当前说明为准。</p>
+  <a class="go" href="https://notion.so/students" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="software" data-title="microsoft 365 premium 大学生免费 12 个月">
+  <div class="card-top"><span class="badge">软件工具</span><span class="score">价值 80 分</span></div>
+  <h3>Microsoft 365 Premium 大学生免费 12 个月</h3>
+  <p class="value">12 个月 Microsoft 365 Premium 免费（年费价 $199.99）</p>
+  <p class="summary">Microsoft 官方教育页：限时用大学邮箱可免费获得 12 个月 Microsoft 365 Premium（含桌面版 Word/Excel/PowerPoint、Copilot、1TB OneDrive）；另 Office 365 A1 教育版对符合条件的师生长期免费。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（以学校邮箱验证为准）</span></div>
+  <details><summary>参与条件</summary><p>需符合条件的大学邮箱验证，限时优惠，无官方公布的明确截止日；12 个月后自动按标准价续费；A1 教育版需学校已购买教育许可。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开 Microsoft 教育优惠页</li><li>输入大学邮箱验证学生身份</li><li>领取 12 个月 Microsoft 365 Premium</li><li>到期前取消可避免自动续费</li></ol></details>
+  <p class="risk">需绑定支付方式，到期自动续费；仅作情报记录。</p>
+  <a class="go" href="http://Office.com/GetOffice365" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ai" data-title="perplexity education pro 学生价 $10/月（原价 $20/月，5 折）">
+  <div class="card-top"><span class="badge">AI 订阅</span><span class="score">价值 80 分</span></div>
+  <h3>Perplexity Education Pro 学生价 $10/月（原价 $20/月，5 折）</h3>
+  <p class="value">Education Pro $10/month（Pro 原价 $20/month），每年省 $120</p>
+  <p class="summary">Perplexity 官方帮助中心确认：验证过的学生/教师可以 $10/月订阅 Education Pro，包含全部 Pro 功能（无限 Pro 搜索、高级模型、Learn Mode 等），为 Pro 原价 $20/月的一半。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（Perplexity 支持的国家/地区，价格因国家而异、税前标价）</span></div>
+  <details><summary>参与条件</summary><p>须经 SheerID 验证学生/教师身份；仅限在 perplexity.ai 桌面网页端结账，不可通过 PayPal、App Store 或 Google Play 订阅；每年需重新验证</p></details>
+  <details><summary>领取步骤</summary><ol><li>在桌面浏览器打开 perplexity.ai 并登录</li><li>点击左下角 Upgrade，切换到 Education 计划</li><li>点击 Verify as student 完成 SheerID 验证</li><li>用有效信用卡/借记卡结账开通</li></ol></details>
+  <p class="risk">仅作情报记录；订阅自动续费，价格为税前价、结账时可能加税，取消前请确认续费日期。</p>
+  <a class="go" href="https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ucard" data-title="bybit card：新卡用户首 30 天 10% 返现，最高 120 usdt">
+  <div class="card-top"><span class="badge">虚拟卡</span><span class="score">价值 80 分</span></div>
+  <h3>Bybit Card：新卡用户首 30 天 10% 返现，最高 120 USDT</h3>
+  <p class="value">10% Cashback, up to 120 USDT</p>
+  <p class="summary">Bybit 官方 Wiki 卡片页（2026-11-26 更新）：新 Bybit 卡用户在餐饮、旅行、时尚等消费上首 30 天可享 10% 返现，最高 120 USDT；虚拟卡免费发放，可绑 Apple Pay/Google Pay，实体卡可 ATM 取现；返现按层级以 BYB 计价，标准返现 2% 起。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：Bybit Card 支持地区（EEA、英国、阿根廷、巴西、澳大利亚等，以官网为准）</span></div>
+  <details><summary>参与条件</summary><p>仅限新 Bybit 卡用户；10% 为首 30 天推广返现，上限 120 USDT，之后按持仓/VIP 层级返现（标准约 2%）；返现以 BYB 发放；仅加密资产出资的消费计入返现（2026-10-05 起规则），法币出资消费不计；具体费率、限额与支持地区以 bybit.com/en/cards 为准。</p></details>
+  <details><summary>领取步骤</summary><ol><li>注册并验证 Bybit 账号</li><li>在 bybit.com/en/cards 申请 Bybit Card（先领虚拟卡）</li><li>用卡在餐饮、旅行、时尚等场景消费</li><li>首 30 天内享受 10% 返现（上限 120 USDT）</li></ol></details>
+  <p class="risk">仅作情报记录；返现按层级与出资方式而定，加密资产消费可能产生税务影响，注意当地法规与平台规则。</p>
+  <a class="go" href="https://www.bybit.com/en/wiki/article/bybit-crypto-debit-card-how-it-works/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="crypto" data-title="finder x coinbase $100 promotion：新用户首笔交易 $250+ 得 $100 数字礼品卡">
+  <div class="card-top"><span class="badge">加密货币</span><span class="score">价值 80 分</span></div>
+  <h3>Finder x Coinbase $100 Promotion：新用户首笔交易 $250+ 得 $100 数字礼品卡</h3>
+  <p class="value">$100 digital gift card</p>
+  <p class="summary">2026-12-08 至 2027-01-08，经 Finder 专属链接开设首个 Coinbase 账户，并在开户 15 天内完成至少 $250（含手续费）的首笔交易，可得 $100 数字 Visa 礼品卡；奖励由 Finder（经 Tremendous）发放，非 Coinbase 赞助。</p>
+  <div class="meta"><span>截止：2027-01-08</span><span>地区：美国</span></div>
+  <details><summary>参与条件</summary><p>仅限美国 18+ 法定居民、从未持有任何 Coinbase 账户/服务关系的全新客户；须登录 Finder 会员账号并使用其专属推广链接开户；首笔交易须单笔 ≥$250，多笔累计不算；用于首笔交易的资金在 2027-03-22 前不得转出；Finder 与 Coinbase 姓名邮箱须一致；每人限 1 次。</p></details>
+  <details><summary>领取步骤</summary><ol><li>注册/登录 Finder 会员账号</li><li>经 Finder 专属链接申请并开设新的 Coinbase 账户</li><li>开户 15 天内完成首笔 ≥$250 的买入/卖出/兑换</li><li>保留资金至 2027-03-22，等待 Finder 在 2027-03-22 前发放 $100 数字礼品卡</li></ol></details>
+  <p class="risk">仅作情报记录；奖励由 Finder 发放、非 Coinbase 提供，须遵守 Finder 条款；加密资产价格波动大，注意当地法规与平台规则。</p>
+  <a class="go" href="https://www.finder.com/investments/finder-x-coinbase-reward-offer" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ai" data-title="openai codex 学生 $100 额度（2,500 credits）">
+  <div class="card-top"><span class="badge">AI 订阅</span><span class="score">价值 80 分</span></div>
+  <h3>OpenAI Codex 学生 $100 额度（2,500 credits）</h3>
+  <p class="value">$100 in ChatGPT credits to use in Codex（2,500 credits）</p>
+  <p class="summary">经验证的美国和加拿大在读大学生可领取 $100 ChatGPT 额度（显示为 2,500 credits）用于 Codex，超出套餐内 Codex 用量时使用；额度自发放日起 12 个月后过期，不可转让、不是 API 额度。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：美国、加拿大</span></div>
+  <details><summary>参与条件</summary><p>须为美国或加拿大授予学位大学的在读学生且领取时居住在美/加；SheerID 验证，每人限领一次；需已有 ChatGPT Free/Go/Plus/Pro 账号；额度仅用于 Codex。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开官方领取页并登录 ChatGPT 账号</li><li>用大学邮箱通过 SheerID 完成学生验证</li><li>验证通过后额度自动到账</li><li>在用量页面确认 2,500 credits 后再使用</li></ol></details>
+  <p class="risk">仅作情报记录；额度 12 个月后过期，不可转 API、不可转让；以 OpenAI 官方条款为准。</p>
+  <a class="go" href="https://learn.chatgpt.com/community/students" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="azure for students：$100额度12个月，免信用卡">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 80 分</span></div>
+  <h3>Azure for Students：$100额度12个月，免信用卡</h3>
+  <p class="value">$100 Azure credits，12个月内使用，另享25+免费服务，无需信用卡</p>
+  <p class="summary">微软官方：全日制大学生免信用卡领$100 Azure额度12个月，每年可续。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（Azure商业服务140+国家）</span></div>
+  <details><summary>参与条件</summary><p>仅限18岁以上、认可的两年制或四年制高校全日制在读学生，需学校邮箱验证；每人限一个订阅，每年可续领$100；不适用于MOOC或商业培训</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开Azure for Students页点击开始</li><li>用学校邮箱验证学生身份</li><li>领取$100额度并使用免费服务</li></ol></details>
+  <p class="risk">额度用完或到期后需升级付费订阅才能继续使用；注意及时监控用量。</p>
+  <a class="go" href="https://azure.microsoft.com/en-gb/free/students" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="software" data-title="notion education plan：学生/教师免费升级 plus">
+  <div class="card-top"><span class="badge">软件工具</span><span class="score">价值 80 分</span></div>
+  <h3>Notion Education Plan：学生/教师免费升级 Plus</h3>
+  <p class="value">Plus 计划免费（原价 $10/月年付，$120/年），单人工作区</p>
+  <p class="summary">Notion 官方定价页与帮助中心确认：认可高校学生/教师用学校邮箱可免费将单人工作区升级到 Plus。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球</span></div>
+  <details><summary>参与条件</summary><p>须为 WHED 数据库认可的高校在读学生或教师，Notion 账号主邮箱须为学校邮箱；仅限 1 名成员的工作区（可邀请最多 100 名访客），K-12 不符合资格；含无限上传与 30 天页面历史</p></details>
+  <details><summary>领取步骤</summary><ol><li>用学校邮箱注册或更改 Notion 账号邮箱</li><li>在桌面端/网页端打开 Settings &gt; Upgrade Plan</li><li>选择 Get free Education plan 并确认</li></ol></details>
+  <p class="risk">仅作情报记录；Notion AI 不在教育计划标配内，另有单独限制；注意当地法规与平台规则。</p>
+  <a class="go" href="https://www.notion.com/pricing" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="github student developer pack：学生免费开发工具包（github pro + copilot + azure $100 等）">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 80 分</span></div>
+  <h3>GitHub Student Developer Pack：学生免费开发工具包（GitHub Pro + Copilot + Azure $100 等）</h3>
+  <p class="value">Free access to 25+ Microsoft Azure cloud services plus $100 in Azure credit；Enjoy a credit of $13 USD per month for 24 months（Heroku）；Free GitHub Pro while you are a student</p>
+  <p class="summary">经验证的学生免费获得GitHub Pro、Copilot Student（无限代码补全 + AI Credits额度）、180 core-hours/月Codespaces，以及70+合作伙伴优惠：Azure $100额度 + 25项免费服务（18岁以上）、JetBrains全家桶学生订阅、Heroku每月$13额度（24个月）、Namecheap .me域名1年、MongoDB $50 Atlas额度、1Password免费2年等。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（面向各国在读学生）</span></div>
+  <details><summary>参与条件</summary><p>须年满13岁、在读学位/文凭课程学生，凭学校邮箱或在读证明验证；Azure主权益限18岁以上学生，13–17岁有单独版本；Copilot Student仅限自动模型选择、不含第三方Agent；各合作伙伴权益须在各自网站单独领取、条款各异；部分伙伴可能要求绑卡。</p></details>
+  <details><summary>领取步骤</summary><ol><li>访问education.github.com/pack，点击申请学生开发者包</li><li>登录个人GitHub账号，填写学校信息并上传在读证明</li><li>等待GitHub验证通过（通常几天）</li><li>在礼包页逐项领取所需权益（如Azure、JetBrains、Heroku）</li></ol></details>
+  <p class="risk">仅作情报记录；合作伙伴权益会随时增减，以官方礼包页实时列表为准，毕业或验证过期后权益失效。</p>
+  <a class="go" href="https://education.github.com/pack" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="software" data-title="notion education plan — 学生与教师免费（单人工作区，plus级）">
+  <div class="card-top"><span class="badge">软件工具</span><span class="score">价值 80 分</span></div>
+  <h3>Notion Education Plan — 学生与教师免费（单人工作区，Plus级）</h3>
+  <p class="value">The Education Plan for individual students and teachers: a free plan for a one-member workspace</p>
+  <p class="summary">认可高校的在读学生与教师可用学校邮箱免费升级到Education Plan（单人工作区），含无限页面与Block、10GB文件存储、最多100位访客、30天页面历史；每年用学校邮箱重新验证一次即可续用。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（学校须列入World Higher Education Database）</span></div>
+  <details><summary>参与条件</summary><p>须为WHED名录内认可高校的学生或教师，学校邮箱须为账号主邮箱；工作区须为Free Plan且仅1名成员；每个学校邮箱仅可领取一次；K-12学生/教师不符合；升级到Plus/Business/Enterprise将永久失去该工作区的Education资格；每年重新验证。</p></details>
+  <details><summary>领取步骤</summary><ol><li>用学校邮箱注册/登录Notion（须设为主邮箱）</li><li>确认工作区为Free Plan且仅1名成员</li><li>在桌面或网页端打开 Settings → Upgrade plan</li><li>选择 Get free Education Plan 并确认</li></ol></details>
+  <p class="risk">仅作情报记录；Notion AI完整功能不在该计划内，以官方帮助页当前说明为准。</p>
+  <a class="go" href="https://www.notion.com/en-gb/help/notion-for-education" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ai" data-title="openai codex 学生 $100 额度（2,500 credits，美国/加拿大大学生）">
+  <div class="card-top"><span class="badge">AI 订阅</span><span class="score">价值 80 分</span></div>
+  <h3>OpenAI Codex 学生 $100 额度（2,500 credits，美国/加拿大大学生）</h3>
+  <p class="value">$100 in credits to use in Codex（2,500 credits）</p>
+  <p class="summary">经验证的美国和加拿大在读大学生可获得$100（显示为2,500 credits）的Codex额度，用于在ChatGPT内扩展Codex使用；额度自授予日起12个月后过期，每人限领一次。这不是免费ChatGPT Plus。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：美国，加拿大</span></div>
+  <details><summary>参与条件</summary><p>须为美国或加拿大授予学位大学的在读学生，领取时居住在美国或加拿大；通过SheerID验证；每人限领一次；额度仅用于Codex，非API额度，不可转让/出售。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开官方领取页 https://chatgpt.com/codex/students/</li><li>登录要领取额度的ChatGPT账号</li><li>通过SheerID完成学生验证</li><li>确认账号内出现2,500 credits</li></ol></details>
+  <p class="risk">仅作情报记录；额度12个月后过期，验证错账号无法转移，领取前请确认账号无误。</p>
+  <a class="go" href="https://chatgpt.com/codex/students/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="ai" data-title="github copilot student — 验证学生免费使用 copilot">
+  <div class="card-top"><span class="badge">AI 订阅</span><span class="score">价值 80 分</span></div>
+  <h3>GitHub Copilot Student — 验证学生免费使用 Copilot</h3>
+  <p class="value">Verified students on GitHub Education get free access to Copilot&#x27;s features</p>
+  <p class="summary">通过GitHub Education验证的学生可免费使用Copilot功能，代码补全不限量，另含每月AI额度；GitHub每月重新核查学生资格。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（以GitHub Education认证为准）</span></div>
+  <details><summary>参与条件</summary><p>须为经GitHub Education验证的学生（13岁以上，在读学位/文凭课程）；GitHub每月重新评估资格；验证通过与Copilot激活是两个步骤，激活可能需等待数日。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开 https://github.com/settings/education/benefits</li><li>如未验证，点击 Start an application 完成学生验证</li><li>在免费开发者资源下点击 Learn more</li><li>按提示激活 Copilot Student</li></ol></details>
+  <p class="risk">仅作情报记录；以GitHub官方页面当前条款为准，额度与模型选择以官方计划页为准。</p>
+  <a class="go" href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="vps" data-title="azure for students：全日制大学生$100云额度/年，无需信用卡">
+  <div class="card-top"><span class="badge">云服务</span><span class="score">价值 80 分</span></div>
+  <h3>Azure for Students：全日制大学生$100云额度/年，无需信用卡</h3>
+  <p class="value">$100 Azure额度（12个月）</p>
+  <p class="summary">微软官方确认：符合条件的全日制高等教育学生可获得$100 Azure额度，12个月内使用，无需信用卡，每年在读可续领另$100；另含25+免费服务。</p>
+  <div class="meta"><span>截止：长期有效</span><span>地区：全球（Azure服务地区）</span></div>
+  <details><summary>参与条件</summary><p>须年满18岁、为认可的两年制或四年制学位授予机构全日制学生；用学校邮箱验证；每人限1个订阅，不可转让；额度不可用于支持计划、DevOps、Marketplace等；名额有限。</p></details>
+  <details><summary>领取步骤</summary><ol><li>打开Azure for Students页面</li><li>用学校邮箱创建/登录微软账号</li><li>验证全日制学生身份</li><li>领取$100额度并开始使用</li></ol></details>
+  <p class="risk">仅作情报记录；额度用完服务即停用，升级付费前请确认费用。</p>
+  <a class="go" href="https://azure.microsoft.com/en-gb/pricing/offers/students/" target="_blank" rel="noopener">去官网领取 →</a>
+</article>
+
+<article class="card" data-cat="crypto" data-title="kraken新用户比特币奖励：存$100+交易$100抽$5-$100">
+  <div class="card-top"><span class="badge">加密货币</span><span class="score">价值 80 分</span></div>
+  <h3>Kraken新用户比特币奖励：存$100+交易$100抽$5-$100</h3>
+  <p class="value">$5-$100比特币抽奖奖励（65%为$5或$10）</p>
+  <p class="summary">Kraken官方规则（2026-11-01生效）：通过合作伙伴链接注册的新用户，30天内完成Intermediate验证、存入至少$100法币并交易至少$100，可抽取$5-$100比特币奖励（$5占33%、$10占32%、$15占15%、$25占12%、$50占6%、$100占2%），活动至2027-04-30。</p>
+  <div class="meta"><span>截止：2027-04-30</span><span>地区：欧洲经济区、美国（不含ME/NY/WA/FL）及其他Kraken服务地区</span></div>
+  <details><summary>参与条件</summary><p>新用户；须通过合作伙伴链接并用码KRAKEN/KRAKENPRO注册；30天内完成验证、存款与交易；美国缅因、纽约、华盛顿、佛罗里达除外；奖励有30天提现锁定期。</p></details>
+  <details><summary>领取步骤</summary><ol><li>通过合作伙伴链接注册Kraken新账号（码KRAKEN或KRAKENPRO）</li><li>30天内完成Intermediate身份验证</li><li>存入至少$100法币</li><li>完成至少$100合格交易</li><li>等待抽奖奖励到账</li></ol></details>
+  <p class="risk">仅作情报记录，非投资建议；加密货币价格波动大，可能损失本金，注意当地法规与平台规则。</p>
+  <a class="go" href="https://www.kraken.com/be/legal/promotions" target="_blank" rel="noopener">去官网领取 →</a>
+</article></div>
+  <p class="empty" id="empty">没有匹配的羊毛，换个关键词试试。</p>
+</main>
+<footer>数据来源：GLOBAL DEAL HUNTER · 本页为 2026-12-10 快照，羊毛中心每 2 小时刷新一次</footer>
+<script>
+const chips=document.querySelectorAll('.chip'),q=document.getElementById('q'),grid=document.getElementById('grid'),count=document.getElementById('count'),empty=document.getElementById('empty');
+let cat='all';
+function apply(){
+  const kw=q.value.trim().toLowerCase();let n=0;
+  grid.querySelectorAll('.card').forEach(c=>{
+    const okCat=cat==='all'||c.dataset.cat===cat;
+    const okKw=!kw||c.dataset.title.includes(kw)||c.textContent.toLowerCase().includes(kw);
+    const show=okCat&&okKw;c.style.display=show?'':'none';if(show)n++;
+  });
+  count.textContent='共 '+n+' 条羊毛';
+  empty.style.display=n?'none':'block';
+}
+chips.forEach(ch=>ch.addEventListener('click',()=>{chips.forEach(x=>x.classList.remove('active'));ch.classList.add('active');cat=ch.dataset.filter;apply();}));
+q.addEventListener('input',apply);
+chips[0].classList.add('active');apply();
+</script>
+</body>
+</html>
